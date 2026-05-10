@@ -1,0 +1,19 @@
+scara_sim_node:
+  ros__parameters:
+    controller_type: "computed_torque"
+    dt: 0.001
+    tm: 5.0
+    tf: 10.0
+    q0: [0.0, 0.0, 0.0]
+    qmid: [0.3490658504, 0.6981317008, 0.10]
+    qf: [0.5235987756, 1.0471975512, 0.15]
+    kp: [80.0, 70.0, 250.0]
+    kd: [18.0, 16.0, 45.0]
+    kx: [500.0, 500.0, 500.0]
+    bx: [50.0, 50.0, 30.0]
+    mx: [1.0, 1.0, 1.0]
+    impedance_qd: [0.5235987756, 1.0471975512, 0.15]
+    external_task_force: [0.0, 0.0, 0.0]
+    external_tau: [2.0, 2.0, 3.0]
+    external_start_time: 4.0
+    external_end_time: 6.0
